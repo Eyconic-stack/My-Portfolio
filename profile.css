@@ -53,8 +53,24 @@ button:hover {
     background-color: black;
     color: white;
     padding: 10px;
+    border-radius: 9px;
 }
 .contact:hover {
     background-color: white;
     color: black;
+}
+.resume {
+    background-color: grey;
+    padding: 10px;
+    border-radius: 9px;
+}
+.resume:hover {
+    background-color: black;
+    color: white;
+}
+.link {
+    color: black;
+}
+.link:hover {
+    color: white;
 }
